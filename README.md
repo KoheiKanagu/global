@@ -25,6 +25,7 @@ rm ~/.ssh/config && ln -s ~/Develop/global/global-private/dotfiles/config ~/.ssh
 
 ```sh
 rm ~/.zshrc && ln -s ~/Develop/global/dotfiles/zshrc ~/.zshrc
+rm -f ~/.zshenv && ln -s ~/Develop/global/dotfiles/zshenv ~/.zshenv
 ```
 
 ## initialize
