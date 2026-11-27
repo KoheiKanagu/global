@@ -173,3 +173,9 @@ autoload -Uz compinit && compinit -C
 # Tart
 
 export TART_HOME='/Volumes/SSD/tart'
+# oMLX: CLI shim path begin
+case ":$PATH:" in
+  *":$HOME/.omlx/bin:"*) ;;
+  *) export PATH="$HOME/.omlx/bin:$PATH" ;;
+esac
+# oMLX: CLI shim path end
