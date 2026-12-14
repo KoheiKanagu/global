@@ -30,6 +30,8 @@ brew "docker-credential-helper-ecr"
 brew "exiftool"
 # Collection of GNU find, xargs, and locate
 brew "findutils"
+# Manage Flutter SDK versions per project
+brew "fvm"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GitHub command-line tool
@@ -98,7 +100,5 @@ brew "hashicorp/tap/terraform"
 brew "mobile-dev-inc/tap/maestro", trusted: true
 # Google CLI for Gmail, Calendar, Drive, Docs, Sheets, and more
 brew "openclaw/tap/gogcli", trusted: true
-# Export photos from Apple Photos app and query the Photos database
-brew "rhettbull/osxphotos/osxphotos"
 # JSON navigator and interactive filter leveraging jq
 brew "ynqa/tap/jnv"
