@@ -16,6 +16,8 @@ brew "biome"
 brew "glib"
 # Vector graphics library with cross-device output support
 brew "cairo"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
 # Cross-platform make
 brew "cmake"
 # GNU File, Shell, and Text utilities
