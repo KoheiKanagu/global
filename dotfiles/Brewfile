@@ -1,4 +1,5 @@
 tap "btwld/fvm", "https://github.com/btwld/homebrew-fvm.git", trusted: true
+tap "ertembiyik/tap"
 tap "hashicorp/tap", trusted: true
 tap "mobile-dev-inc/tap"
 tap "openclaw/tap"
@@ -8,6 +9,8 @@ tap "ynqa/tap", trusted: true
 brew "actionlint"
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
+# Fast, lightweight CLI for App Store Connect
+brew "asc"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Toolchain of the web
@@ -96,11 +99,15 @@ brew "xcodegen"
 brew "yq"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
+# Warm Xcode build slots for parallel coding agents
+brew "ertembiyik/tap/xcslot", trusted: true
 # Terraform
 brew "hashicorp/tap/terraform"
 # The easiest way to automate UI testing for your mobile app
 brew "mobile-dev-inc/tap/maestro", trusted: true
 # Google CLI for Gmail, Calendar, Drive, Docs, Sheets, and more
 brew "openclaw/tap/gogcli", trusted: true
+# Export photos from Apple Photos app and query the Photos database
+brew "rhettbull/osxphotos/osxphotos"
 # JSON navigator and interactive filter leveraging jq
 brew "ynqa/tap/jnv"
