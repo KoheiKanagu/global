@@ -1,6 +1,7 @@
 tap "btwld/fvm", "https://github.com/btwld/homebrew-fvm.git", trusted: true
 tap "ertembiyik/tap"
 tap "hashicorp/tap", trusted: true
+tap "mobai-app/tap"
 tap "mobile-dev-inc/tap"
 tap "openclaw/tap"
 tap "rhettbull/osxphotos", "https://github.com/RhetTbull/homebrew-osxphotos", trusted: true
@@ -103,6 +104,8 @@ brew "zoxide"
 brew "ertembiyik/tap/xcslot", trusted: true
 # Terraform
 brew "hashicorp/tap/terraform"
+# Run more iOS, tvOS, watchOS, and visionOS simulators on one Mac by disabling unneeded background daemons
+brew "mobai-app/tap/simslim", trusted: true
 # The easiest way to automate UI testing for your mobile app
 brew "mobile-dev-inc/tap/maestro", trusted: true
 # Google CLI for Gmail, Calendar, Drive, Docs, Sheets, and more
